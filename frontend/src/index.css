@@ -1,3 +1,95 @@
+/* HRMS theme tokens */
+:root,
+html[data-theme="light"] {
+  --bg: #f0f4f9;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --text: #102a43;
+  --text-muted: #718096;
+  --border: #d9e2ec;
+  --border-strong: #aeb8c4;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.12);
+  --danger: #b91c1c;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --success: #047857;
+  --shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  --sidebar-bg: linear-gradient(165deg, #213857 0%, #111727 45%, #15253a 100%);
+  --sidebar-text: #e8eef6;
+  --input-bg: #ffffff;
+  --table-hover: #fafcff;
+  --overlay: rgba(15, 23, 42, 0.45);
+}
+
+/* Dark: charcoal / ash with cool icy undertone (not purple) */
+html[data-theme="dark"] {
+  --bg: #0e1216;
+  --bg-elevated: #141a20;
+  --surface: #171d24;
+  --surface-2: #1c242c;
+  --text: #e6ebf0;
+  --text-muted: #9aa5b0;
+  --border: #2a333c;
+  --border-strong: #3a4652;
+  --accent: #6d95a8;
+  --accent-hover: #84a9ba;
+  --accent-soft: rgba(109, 149, 168, 0.16);
+  --danger: #f0a0a8;
+  --danger-bg: rgba(120, 40, 48, 0.35);
+  --danger-border: rgba(180, 80, 90, 0.45);
+  --success: #7dba9a;
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  --sidebar-bg: linear-gradient(165deg, #12181e 0%, #0c1014 50%, #10161c 100%);
+  --sidebar-text: #d7dee5;
+  --input-bg: #12181e;
+  --table-hover: #1a222a;
+  --overlay: rgba(0, 0, 0, 0.55);
+}
+
+html {
+  color-scheme: light;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Override Vite demo #root constraints for the app shell */
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: initial;
+  border: none;
+  min-height: 100vh;
+  display: block;
+}
+
+.loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--text-muted);
+}
+
+
+/* --- original / residual styles below --- */
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -108,4 +200,14 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.app-top-controls {
+  position: fixed;
+  top: 12px;
+  inset-inline-end: 14px;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }

@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider, useAuth } from "./context/AuthContext";
 import { useLanguage } from "./context/LanguageContext";
 import LanguageSwitcher from "./components/LanguageSwitcher";
+import ThemeSwitcher from "./components/ThemeSwitcher";
 
 import ProtectedRoute from "./components/ProtectedRoute";
 import RoleRoute from "./components/RoleRoute";
@@ -63,7 +64,7 @@ export default function App() {
     <AuthProvider>
       <BrowserRouter>
         {/* Global language switcher — top corner */}
-        <LanguageSwitcher />
+        <div className="app-top-controls"><ThemeSwitcher /><LanguageSwitcher /></div>
 
         <Routes>
           <Route path="/login" element={<Login />} />

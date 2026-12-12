@@ -1,0 +1,37 @@
+.theme-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border, #d0d7de);
+  background: var(--surface, #ffffff);
+  color: var(--text, #172033);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.theme-switcher:hover {
+  border-color: var(--accent, #3b82f6);
+}
+
+.theme-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.theme-label {
+  line-height: 1;
+}
+
+@media (max-width: 520px) {
+  .theme-label {
+    display: none;
+  }
+  .theme-switcher {
+    padding: 6px 10px;
+  }
+}

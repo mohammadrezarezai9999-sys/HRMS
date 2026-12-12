@@ -2,7 +2,8 @@
 .admin-page {
     min-height: 100vh;
     padding: 30px;
-    direction: rtl;
+    background: var(--bg);
+    color: var(--text);
 }
 
 
@@ -22,14 +23,14 @@
 
     font-size: 27px;
 
-    color: #102a43;
+    color: var(--text);
 }
 
 
 .page-header p {
     margin-top: 7px;
 
-    color: #718096;
+    color: var(--text-muted);
 
     font-size: 14px;
 }
@@ -38,14 +39,13 @@
 /* Card */
 
 .admin-card {
-    background: white;
+    background: var(--surface);
 
     border-radius: 14px;
 
     padding: 20px;
 
-    box-shadow:
-        0 5px 20px rgba(0, 0, 0, 0.06);
+    box-shadow: var(--shadow);
 
     overflow-x: auto;
 }
@@ -63,9 +63,9 @@
 
 
 .admin-card th {
-    background: #f7f9fc;
+    background: var(--surface-2);
 
-    color: #52667a;
+    color: var(--text-muted);
 
     font-size: 13px;
 
@@ -80,17 +80,16 @@
 .admin-card td {
     padding: 15px;
 
-    border-top:
-        1px solid #edf1f5;
+    border-top: 1px solid var(--border);
 
-    color: #34495e;
+    color: var(--text);
 
     font-size: 13px;
 }
 
 
 .admin-card tbody tr:hover {
-    background: #fafcff;
+    background: var(--table-hover);
 }
 
 
@@ -186,7 +185,7 @@
 
 
 .notification-item {
-    background: white;
+    background: var(--surface);
 
     padding: 17px;
 
@@ -414,7 +413,7 @@
 }
 
 .stat-card {
-    background: #ffffff;
+    background: var(--surface);
     border-radius: 12px;
     padding: 22px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
@@ -543,7 +542,7 @@
 }
 
 .modal-card {
-    background: white;
+    background: var(--surface);
     width: 100%;
     max-width: 650px;
 
@@ -691,4 +690,28 @@
 @media (max-width: 560px) {
     .admin-page { padding: 12px; }
     .page-header h1 { font-size: 22px; }
+}
+
+
+/* theme-aware admin controls */
+.admin-page input,
+.admin-page select,
+.admin-page textarea {
+    background: var(--input-bg);
+    color: var(--text);
+    border-color: var(--border);
+}
+.admin-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+.primary-btn,
+button.primary-btn {
+    background: var(--accent);
+    color: #fff;
+}
+.primary-btn:hover,
+button.primary-btn:hover {
+    background: var(--accent-hover);
 }

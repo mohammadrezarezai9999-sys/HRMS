@@ -351,6 +351,8 @@ const translations = {
     status: "Status",
     notFound: "404 - Page not found",
     language: "Language",
+    themeDark: "Dark mode",
+    themeLight: "Light mode",
     refresh: "Refresh",
     close: "Close",
     closeForm: "Close form",

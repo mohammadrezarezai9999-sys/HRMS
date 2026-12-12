@@ -63,8 +63,11 @@ export default function App() {
   return (
     <AuthProvider>
       <BrowserRouter>
-        {/* Global language switcher — top corner */}
-        <div className="app-top-controls"><ThemeSwitcher /><LanguageSwitcher /></div>
+        {/* Theme (dark) on one side, language on the opposite side (follows dir) */}
+        <div className="app-top-controls">
+          <ThemeSwitcher />
+          <LanguageSwitcher />
+        </div>
 
         <Routes>
           <Route path="/login" element={<Login />} />

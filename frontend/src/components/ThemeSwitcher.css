@@ -1,3 +1,4 @@
+/* Opposite side of language switcher (via .app-top-controls space-between + dir) */
 .theme-switcher {
   display: inline-flex;
   align-items: center;
@@ -12,6 +13,7 @@
   cursor: pointer;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   transition: background 0.2s, border-color 0.2s, color 0.2s;
+  backdrop-filter: blur(8px);
 }
 
 .theme-switcher:hover {

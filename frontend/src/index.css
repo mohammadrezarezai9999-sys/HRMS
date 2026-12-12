@@ -202,12 +202,20 @@ code {
   background: var(--code-bg);
 }
 
+/* Language on inline-end, Theme (dark mode) on the opposite side */
 .app-top-controls {
   position: fixed;
   top: 12px;
-  inset-inline-end: 14px;
+  left: 14px;
+  right: 14px;
   z-index: 2000;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 8px;
+  pointer-events: none;
+}
+
+.app-top-controls > * {
+  pointer-events: auto;
 }

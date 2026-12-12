@@ -1,7 +1,6 @@
 /* Admin sidebar, logo toggle, and responsive shell */
 /* =========================================================
    HRMS SIDEBAR - Strong Preview Edition
-   هماهنگ با رنگ صفحه
 ========================================================= */
 
 .admin-sidebar {
@@ -421,6 +420,20 @@ html[dir="ltr"] .admin-layout.sidebar-closed.is-desktop .admin-sidebar {
     background: rgba(15, 23, 42, 0.45);
     z-index: 900;
     cursor: pointer;
+}
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: ltr; /* این خط باعث می‌شود نوار بالا همیشه چپ‌چین بماند */
+}
+
+/* استایل کانتینر های کناری */
+.topbar-side {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* فاصله بین دکمه منو (HR) و دکمه زبان */
 }
 
 @media (max-width: 900px) {
